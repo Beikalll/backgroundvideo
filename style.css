@@ -1,0 +1,180 @@
+*{
+     padding: 0;
+     margin: 0;
+     box-sizing: border-box;
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+.bckvideo {
+     position: relative;
+}
+body{
+     color: white;
+     overflow-x: hidden;
+}
+.video {
+     position: absolute;
+     object-fit: cover;
+     overflow: hidden;
+     z-index: -1;
+}
+
+.container {
+     z-index: 1;
+     max-width: 1400px;
+     width: 100%;
+     margin: 0 auto;
+}
+
+header {
+     
+     display: flex;
+}
+
+ul {
+     list-style: none;
+     display: flex;
+     gap: 40px;
+}
+
+a {
+     text-decoration: none;
+     color: white;
+}
+
+.headercontainer {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding-top: 30px;
+}
+
+.textcontainer {
+     position: relative;
+}
+.textbox {
+     position: absolute;
+     top: 750px;
+}
+h1 {
+     font-size: 42px;
+     margin: 5px auto 18px auto;
+}
+
+p {
+     font-size: 18px;
+     
+}
+
+.btn {
+     padding: 15px 30px;
+     color: white;
+     cursor: pointer;
+     background-color: transparent;
+     border: 2px solid white;
+     
+}
+
+.strelka {
+     position: absolute;
+     left: 50%;
+     top: 975px;
+}
+
+.bckvideo2 {
+     position: relative;
+     margin-top: 1024px;
+     width: 100%;
+     background-color: black;
+}
+.marssection {
+     background-color: black;
+     height: 1100px;
+     width: 1920px;
+}
+.marsvideo {
+    position: absolute;
+     object-fit: cover;
+     overflow: hidden;
+     z-index: 1; 
+     right: 0
+}
+
+.textcontainer2 {
+     position: relative;
+     
+}
+
+.textbox2 {
+     position: absolute;
+     left: -62px;
+     top: 750px;
+}
+
+.strelka2 {
+     top: 1050px;
+}
+.bckvideo3 {
+     position: relative;
+     
+}
+.vzlet {
+     position: absolute;
+     object-fit: cover;
+     overflow: hidden;
+     z-index: 1; 
+     
+}
+
+.textcontainer3 {
+     position: relative;
+}
+
+.textbox3 {
+     position: absolute;
+     top: 750px;
+     left: -62px;
+}
+
+.strelka3 {
+     top: 1050px;
+}
+.bckvideo4{
+     position: relative;
+}
+.star {
+     position: absolute;
+     object-fit: cover;
+     overflow: hidden;
+     z-index: 1;
+}
+
+.textbox4{
+     position: absolute;
+     top: 750px;
+     left: -62px;
+}
+
+.strelka4 {
+     top: 1050px;
+}
+
+footer {
+     background-color: black;
+     margin-top: 1075px;
+     height: 100px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+
+}
+
+.footercontainer {
+     display: flex;
+     justify-content: center;
+}
+
+.footerul {
+     display: flex;
+     gap: 50px;
+}
